@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Save as res/drawable/ribbon_banner.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main ribbon body -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#C93659"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+
+    <!-- Top darker stripe -->
+    <item
+        android:top="0dp"
+        android:bottom="60dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#B02D4D"/>
+            <corners
+                android:topLeftRadius="8dp"
+                android:topRightRadius="8dp"/>
+        </shape>
+    </item>
+
+    <!-- Bottom darker stripe -->
+    <item
+        android:top="60dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#B02D4D"/>
+            <corners
+                android:bottomLeftRadius="8dp"
+                android:bottomRightRadius="8dp"/>
+        </shape>
+    </item>
+
+</layer-list>
